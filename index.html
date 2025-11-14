@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Taller de Crafteo Mágico</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>El Taller de Crafteo Mágico</h1>
+    </header>
+    <main class="taller-container">
+        
+        <section class="columna" id="inventario-container">
+                <h2>Inventario</h2>
+            </div>
+            
+            <div id="inventario" class="zona-lista">
+                <div class="ingrediente" draggable="true" data-tipo="metal">Hierro</div>
+                <div class="ingrediente" draggable="true" data-tipo="madera">Madera</div>
+                <div class="ingrediente" draggable="true" data-tipo="polvora">Pólvora</div>
+                <div class="ingrediente" draggable="true" data-tipo="metal">Hierro</div>
+                <div class="ingrediente" draggable="true" data-tipo="polvora">Pólvora</div>
+                <div class="ingrediente" draggable="true" data-tipo="madera">Madera</div>
+                <div class="ingrediente" draggable="true" data-tipo="gema">Gema Mística</div>
+                <div class="ingrediente" draggable="true" data-tipo="polvora">Pólvora</div>
+                <div class="ingrediente" draggable="true" data-tipo="metal">Hierro</div>
+                <div class="ingrediente" draggable="true" data-tipo="polvora">Pólvora</div>
+                <div class="ingrediente" draggable="true" data-tipo="gema">Gema Mística</div>
+                <div class="ingrediente" draggable="true" data-tipo="madera">Madera</div>
+            </div>
+        </section>
+
+        <section class="columna" id="estaciones-container">
+            <h2>Estaciones de Trabajo</h2>
+            <div class="zona-lista">
+                <div class="estacion" data-acepta="metal">
+                    <h3>La Forja</h3>
+                    <p>(Acepta: Metal)</p>
+                </div>
+                <div class="estacion" data-acepta="madera">
+                    <h3>Banco de Carpintero</h3>
+                    <p>(Acepta: Madera)</p>
+                </div>
+                
+                <div class="estacion" id="mesa-alquimia" data-acepta="polvora">
+                    <h3>Mesa de Alquimia</h3>
+                    <p>(Acepta: Pólvora)</p>
+                </div>
+
+                <div class="estacion" id="alquimia-plus">
+                    <h3>Alquimia Plus</h3>
+                    <p>(Requiere 2 ingredientes)</p>
+                    <div class="slots-alquimia">
+                        <div class="slot-alquimia" data-acepta-slot="polvora">Pólvora</div>
+                        <div class="slot-alquimia" data-acepta-slot="gema">Gema Mística</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="columna" id="almacen-container">
+            <h2>Almacén de Productos</h2>
+            <div class="zona-lista">
+                <div class="producto">
+                    <span>Lingotes de Acero</span>
+                    <span id="contador-metal" class="contador">0</span>
+                </div>
+                <div class="producto">
+                    <span>Flechas</span>
+                    <span id="contador-madera" class="contador">0</span>
+                </div>
+                <div class="producto">
+                    <span>Bombas</span>
+                    <span id="contador-polvora" class="contador">0</span>
+                </div>
+                <div class="producto">
+                    <span>Poción de Poder</span>
+                    <span id="contador-pocion" class="contador">0</span>
+                </div>
+            </div>
+            <!--Mejora propuesta-->
+            <button id="btn-reset" title="Restablecer Taller">Resetear juego</button>
+        </section>
+
+    </main>
+</body>
+</html>
